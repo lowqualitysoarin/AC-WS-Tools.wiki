@@ -30,7 +30,7 @@ If you do, you are ready for adding attachments on your gun.
 
 <br     />
 
-###### [] Step 1: Adding Attachments On The Desired Container
+###### [] Adding Attachments On The Desired Container
 
 Get to the prefab that you want to add your attachment on. (Here I'll be adding a stock, so I'll go to the "stocksattachments" prefab)
 
