@@ -79,6 +79,8 @@ Other attachments categories uses the same thing. You did here, and it should be
 The first item on some categories are automatically set as default. And can trigger some functions that restores defaults, etc...
 > For Example: Barrels, Stocks, Magazines, Underbarrels.
 
+If you have nothing to add in your Attachment's gameObject use the "empty (DO NOT REMOVE)" prefab.
+
 
 
 
