@@ -7,7 +7,7 @@ To use them you'll have to put the function names next to your attachment's game
 
 ![image](https://user-images.githubusercontent.com/112636231/189492892-5a5a0356-ed3c-465b-bc51-94786b9c2acd.png)
 
-These are are spelling and capitalization sensitive. One wrong type or capitalization of a lexicon will not trigger the built in functions, especially if you forgot the two brackets.
+These are are spelling and capitalization sensitive. One wrong type or capitalization of a lexicon will not trigger the built in functions, especially if you forgot the two curly brackets.
 
 
 ## Barrels
