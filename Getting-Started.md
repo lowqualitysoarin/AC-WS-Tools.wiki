@@ -5,7 +5,7 @@
 
 ###### [] Step One: Installation
 
-Download the Pravus Framework modding tools via "github page".
+Download the ACWS modding tools via "github page".
 
 Just click on the file and click "Download" or open the "Raw File".
 
@@ -245,7 +245,7 @@ Since ACWS spits custom errors if there are some!
 
 <br       />
 
-##### [] Pravus Framework Syntax
+##### [] ACWS Syntax
 
 Green = Indicates if ACWS found a addon for it or a good firearm status.
 
