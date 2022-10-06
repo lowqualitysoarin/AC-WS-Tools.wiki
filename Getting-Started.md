@@ -1,10 +1,12 @@
 # Welcome to the Modding 101 of ACWS/Pravus Framework
 
 ## A Text guide that should get you set up with your first ACWS supported firearm.
-I may not be able to update the screenshots atm.
+
 <br    />
 
 ###### [] Step One: Installation
+
+###### Note: I may not be able to update the screenshots atm.
 
 Download the ACWS modding tools via "github page".
 
