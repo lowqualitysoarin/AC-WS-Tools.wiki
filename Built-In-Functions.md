@@ -1,6 +1,6 @@
 # Built In Functions
 
-There are a few built in functions in Pravus Framework. These only works on their respective attachment types.
+There are a few built in functions in AC:WS. These only works on their respective attachment types.
 To use them you'll have to put the function names next to your attachment's game object name. Like this in the image below..
 
 <br    />
