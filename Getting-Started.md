@@ -1,6 +1,6 @@
-# Welcome to the Modding 101 of Pravus Framework
+# Welcome to the Modding 101 of ACWS/Pravus Framework
 
-## A Text guide that should get you set up with your first Pravus Framework supported firearm.
+## A Text guide that should get you set up with your first ACWS supported firearm.
 <br    />
 
 ###### [] Step One: Installation
@@ -11,7 +11,7 @@ Just click on the file and click "Download" or open the "Raw File".
 
 ###### Unity Setup
 
-Open up your Unity Project and then find the Pravus Framework tools in your directory and open it.
+Open up your Unity Project and then find the ACWS tools in your directory and open it.
 
 Just hit "Import" and you are all set.
 
@@ -20,12 +20,12 @@ Just hit "Import" and you are all set.
 
 ###### [] Step Two: Basic Setup
 
-Find the "Pravus Framework Tools" Folder
+Find the "ACWS Tools" Folder
 
 <br     />
 
 
-Then go to the "PravusFrame" folder and drag the "PravusFramework_Base" prefab in your weapon.
+Then go to the "ACWS Base" folder and drag the "ACWS_Base" prefab in your weapon.
 
 <br    />
 
@@ -33,7 +33,7 @@ Then go to the "PravusFrame" folder and drag the "PravusFramework_Base" prefab i
 
 **Heads Up!!!**
 
-() Do not rename the base prefab. Or else Pravus Framework won't be able to recognise if it has support.
+() Do not rename the base prefab. Or else ACWS won't be able to recognise if it has support.
 
 () Try not to put the base prefab outside the weapon's prefab. It won't work.
 
@@ -232,7 +232,7 @@ Simply just follow what it says.
 
 # And you are done!
 
-You've finish the basic setup of your Pravus Framework supported firearm. Export the weapon with the Pravus Framework Mutator enabled and try it out.
+You've finish the basic setup of your ACWS supported firearm. Export the weapon with the ACWS Base Mutator enabled and try it out.
 
 <br     />
 
@@ -241,22 +241,22 @@ You've finish the basic setup of your Pravus Framework supported firearm. Export
 You can open up your console by hitting "PageUP".
 
 This will help you if you missed something or missing some dependecies.
-Since Pravus Framework spits custom errors if there are some!
+Since ACWS spits custom errors if there are some!
 
 <br       />
 
 ##### [] Pravus Framework Syntax
 
-Green = Indicates if Pravus Framework found a addon for it or a good firearm status.
+Green = Indicates if ACWS found a addon for it or a good firearm status.
 
 <br   />
 
-Yellow = Indicates if Pravus Framework found something missing that is optional or a Heads Up changes. (Just a light warning.)
+Yellow = Indicates if ACWS found something missing that is optional or a Heads Up changes. (Just a light warning.)
 > Might be triggered alongside with real errors.
 
 <br   />
 
-Red = Indicates if Pravus Framework found something missing that is important. (Heavy Warning.)
+Red = Indicates if ACWS found something missing that is important. (Heavy Warning.)
 > Might be triggered alongside with real errors.
 
 <br   />
