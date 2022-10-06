@@ -6,8 +6,6 @@
 
 ###### [] Step One: Installation
 
-###### Note: I may not be able to update the screenshots atm.
-
 Download the ACWS modding tools via "github page".
 
 Just click on the file and click "Download" or open the "Raw File".
