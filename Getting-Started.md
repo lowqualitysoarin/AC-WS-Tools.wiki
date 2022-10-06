@@ -106,9 +106,9 @@ To set them up. There is a text file that shows what will you put in those value
 **Inside the text file.**
 
 ```
-Be sure you've set up the default recoil values
+Be sure you've set up the default recoil values.
 
-If you don't this is how you set it up...
+If you don't, this is how you set it up...
 
 
 defaultrecoilval1 = Base Kickback
